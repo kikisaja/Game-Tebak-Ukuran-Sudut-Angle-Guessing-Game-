@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Angle Guessing Game 📐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-card">
+        <!-- Header -->
+        <header class="app-header">
+            <span class="badge">kikisaja No. 189</span>
+            <h1>📐 ANGLE GUESSING GAME</h1>
+            <p>Perhatikan besar sudut yang terbentuk pada garis, lalu tebak berapa derajat (°)!</p>
+        </header>
+
+        <!-- Papan HUD Skor & Ronde -->
+        <div class="hud-grid">
+            <div class="hud-box score">
+                <span>Skor Total</span>
+                <strong id="val-score">0</strong>
+            </div>
+            <div class="hud-box round">
+                <span>Ronde</span>
+                <strong id="val-round">1 / 5</strong>
+            </div>
+            <div class="hud-box streak">
+                <span>Streak</span>
+                <strong id="val-streak">0🔥</strong>
+            </div>
+        </div>
+
+        <!-- Canvas Area Visualisasi Sudut -->
+        <div class="canvas-stage">
+            <canvas id="angle-canvas" width="360" height="200"></canvas>
+        </div>
+
+        <!-- Form Tebakan & Kontrol -->
+        <div class="guess-section" id="guess-section">
+            <div class="input-unit">
+                <input type="number" id="input-guess" placeholder="Masukkan derajat..." min="1" max="180">
+                <span>°</span>
+            </div>
+            <button type="button" id="btn-submit" class="btn-submit">🎯 TEBAK</button>
+        </div>
+
+        <!-- Kotak Hasil Umpan Balik (Feedback) -->
+        <div class="feedback-box hidden" id="feedback-box">
+            <div class="feedback-info">
+                <strong id="fb-title">Hebat!</strong>
+                <p id="fb-desc">Sudut asli: 90° | Selisih: 0°</p>
+            </div>
+            <button type="button" id="btn-next" class="btn-next">Lanjut Ronde ➡️</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
